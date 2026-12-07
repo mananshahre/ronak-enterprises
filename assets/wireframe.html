@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ronak Enterprises — Website Wireframe</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f4f4; color: #333; margin: 0; padding: 40px; }
+  h1 { font-size: 26px; margin-bottom: 6px; }
+  .sub { color: #777; margin-bottom: 30px; font-size: 15px; max-width: 900px; }
+  .pages { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; max-width: 1200px; }
+  .page { background: #fff; border: 2px solid #999; border-radius: 8px; padding: 14px; }
+  .page h2 { font-size: 16px; margin-bottom: 10px; border-bottom: 1px dashed #999; padding-bottom: 8px; }
+  .box { border: 1.5px dashed #888; border-radius: 6px; background: #eee; color: #666;
+         font-size: 11.5px; text-align: center; padding: 10px 6px; margin-bottom: 8px; }
+  .box.dark { background: #d7dce3; border-color: #66707d; color: #444; }
+  .row { display: grid; gap: 8px; margin-bottom: 8px; }
+  .row.c2 { grid-template-columns: 1fr 1fr; }
+  .row.c3 { grid-template-columns: 1fr 1fr 1fr; }
+  .row .box { margin-bottom: 0; }
+  .note { font-size: 11px; color: #999; font-style: italic; }
+</style>
+</head>
+<body>
+  <h1>Ronak Enterprises — Website Wireframe</h1>
+  <p class="sub">Structure sketch for the four pages. Block names describe content; final design uses the brand palette (deep navy, ivory, gold) with a subtle jaali motif strip between sections. Services, brands and trust points are folded into these four pages instead of having pages of their own.</p>
+
+  <div class="pages">
+
+    <div class="page">
+      <h2>1. Home (index.html)</h2>
+      <div class="box dark">PRELOADER — rolling tyre with RE mark, full logo slides in</div>
+      <div class="box dark">HEADER — original logo, nav (4 pages), music on/off button</div>
+      <div class="box dark">HERO — mantra headline "Comfort in every kilometre", real tagline kicker, 55+ badge, 2 CTAs</div>
+      <div class="row c3"><div class="box">Drive photo</div><div class="box">Drive photo</div><div class="box">Drive photo</div></div>
+      <div class="box">SOUL — "Ronak means radiance" intro, 2 short paragraphs</div>
+      <div class="row c2"><div class="box">The craft — text</div><div class="box">Wheel photo</div></div>
+      <div class="row c2"><div class="box">Hands photo</div><div class="box">What we do well — 3 numbered items</div></div>
+      <div class="box dark">REVIEWS — sideways-scrolling real review cards + arrows</div>
+      <div class="box">BRAND LINE — 8 brand names, one quiet row + ratings line</div>
+      <div class="box dark">CTA — plan your visit</div>
+      <div class="box dark">FOOTER — full logo, mantra, nav, contact</div>
+    </div>
+
+    <div class="page">
+      <h2>2. Our Story (story.html)</h2>
+      <div class="box dark">HEADER — logo, nav (4 pages), music button</div>
+      <div class="box dark">PAGE HERO — title + warm intro</div>
+      <div class="row c2"><div class="box">Where it began — text</div><div class="box">Tyre photo</div></div>
+      <div class="box dark">QUOTE BAND — "Ronak means radiance"</div>
+      <div class="row c4" style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;margin-bottom:8px;"><div class="box" style="margin-bottom:0;">55+ yrs</div><div class="box" style="margin-bottom:0;">3 gen.</div><div class="box" style="margin-bottom:0;">8 brands</div><div class="box" style="margin-bottom:0;">4.9★</div></div>
+      <div class="box">TIMELINE — 1970 to today, 5 milestones</div>
+      <div class="row c3"><div class="box">Promise 1</div><div class="box">Promise 2</div><div class="box">Promise 3</div></div>
+      <div class="row c2"><div class="box">Welcome — invitation text + CTA</div><div class="box">Shop photo + 55+ badge</div></div>
+      <div class="box dark">FOOTER</div>
+    </div>
+
+    <div class="page">
+      <h2>3. FAQs (faq.html)</h2>
+      <div class="box dark">HEADER</div>
+      <div class="box dark">PAGE HERO — title + "call the shop" line</div>
+      <div class="box">FAQ LIST — 10 expandable questions (details element, no JS)</div>
+      <div class="box dark">FOOTER</div>
+    </div>
+
+    <div class="page">
+      <h2>4. Contact Us (contact.html)</h2>
+      <div class="box dark">HEADER</div>
+      <div class="box dark">PAGE HERO — "Come say hello"</div>
+      <div class="row c2"><div class="box">Visit / call / email / hours / social</div><div class="box">Enquiry form (placeholder until email is confirmed)</div></div>
+      <div class="box dark">CALL BAND — "Prefer to just call?" + number</div>
+      <div class="box dark">FOOTER</div>
+    </div>
+
+  </div>
+
+  <p class="note" style="margin-top:24px;">Wireframe v5 — December 2026. Earlier drafts had six pages; services and brands are now folded into Home and Our Story for a calmer, more personal site. Every page plays soft background music (self-composed, starts after your first click) with an on/off button in the navbar, all copy is written as a conversation with the customer, sections reveal gently on scroll, and a back-to-top button follows the reader. Palette: navy/black gradients, pure white, bluish grey, gold accents.</p>
+</body>
+</html>
