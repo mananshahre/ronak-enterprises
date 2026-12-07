@@ -96,31 +96,67 @@
     </div>
   </section>
 
-  <!-- 03 Why Ronak exists: pinned storytelling. The screen holds still while the pictures and lines change as you scroll. -->
-  <section class="manifesto" id="manifesto">
-    <div class="manifesto-sticky">
-      <div class="manifesto-images" aria-hidden="true">
-        <img class="manifesto-img active" src="images/ai-night-drive.jpg" alt="">
-        <img class="manifesto-img" loading="lazy" decoding="async" src="images/hero-road.jpg" alt="">
-        <img class="manifesto-img" loading="lazy" decoding="async" src="images/drive-pov.jpg" alt="">
-        <img class="manifesto-img" loading="lazy" decoding="async" src="images/tyre-closeup.jpg" alt="">
-        <img class="manifesto-img" loading="lazy" decoding="async" src="images/mechanic-hands.jpg" alt="">
-        <img class="manifesto-img" loading="lazy" decoding="async" src="images/shop-counter.jpg" alt="">
-        <img class="manifesto-img" loading="lazy" decoding="async" src="images/shop-front.jpg" alt="">
-      </div>
-      <div class="manifesto-shade"></div>
-      <div class="manifesto-stage">
-        <div class="manifesto-panel active" data-img="0"><img class="manifesto-bigmark" src="images/re-logo-full.png" alt="Ronak Enterprises. Your trusted comfort and tyre partner in Charotar."></div>
-        <div class="manifesto-panel" data-img="1"><h2>A good drive begins where your car meets the road.</h2></div>
-        <div class="manifesto-panel" data-img="2"><h2>Your tyres are your vehicle&rsquo;s only connection to the road.</h2></div>
-        <div class="manifesto-panel" data-img="3"><h2>Their selection, condition and care matter every time you drive.</h2></div>
-        <div class="manifesto-panel" data-img="4"><h2><em class="brand-word">Ronak</em> exists to make those decisions simpler.</h2></div>
-        <div class="manifesto-panel" data-img="5"><h2>For over 56 years, we have helped drivers in Anand find the right tyres, understand their options and get the tyre care their vehicles need.</h2></div>
-        <div class="manifesto-panel" data-img="6"><img class="manifesto-bigmark small" src="images/re-logo-full.png" alt="Ronak Enterprises"><h2>Because a confident drive begins with the right foundation.</h2><p><a href="story.html" class="manifesto-link">Discover the Ronak story &rarr;</a></p></div>
-        <div class="manifesto-count" id="manifestoCount" aria-hidden="true">01 / 07</div>
-        <div class="manifesto-bar" aria-hidden="true"><span id="manifestoBar"></span></div>
-      </div>
+  <!-- 03 Why Ronak exists: split story. Each step has a line of text on one side and a picture on the other, cut on a diagonal. The picture drifts a little as you scroll. -->
+  <section class="split-story" id="manifesto">
+    <div class="ss-intro">
+      <img src="images/re-logo-full.png" alt="Ronak Enterprises. Your trusted comfort and tyre partner in Charotar.">
+      <p class="kicker">03 &middot; Why Ronak exists</p>
     </div>
+    <article class="ss-step">
+      <div class="ss-copy">
+        <span class="ss-num">01</span>
+        <h2>A good drive begins where your car meets the road.</h2>
+      </div>
+      <div class="ss-media" aria-hidden="true">
+        <div class="ss-photo"><img src="images/ai-night-drive.jpg" alt=""></div>
+      </div>
+    </article>
+    <article class="ss-step ss-alt">
+      <div class="ss-copy">
+        <span class="ss-num">02</span>
+        <h2>Your tyres are your vehicle&rsquo;s only connection to the road.</h2>
+      </div>
+      <div class="ss-media" aria-hidden="true">
+        <div class="ss-photo"><img loading="lazy" decoding="async" src="images/drive-pov.jpg" alt=""></div>
+      </div>
+    </article>
+    <article class="ss-step">
+      <div class="ss-copy">
+        <span class="ss-num">03</span>
+        <h2>Their selection, condition and care matter every time you drive.</h2>
+      </div>
+      <div class="ss-media" aria-hidden="true">
+        <div class="ss-photo"><img loading="lazy" decoding="async" src="images/tyre-closeup.jpg" alt=""></div>
+      </div>
+    </article>
+    <article class="ss-step ss-alt">
+      <div class="ss-copy">
+        <span class="ss-num">04</span>
+        <h2><em class="brand-word">Ronak</em> exists to make those decisions simpler.</h2>
+      </div>
+      <div class="ss-media" aria-hidden="true">
+        <div class="ss-photo"><img loading="lazy" decoding="async" src="images/mechanic-hands.jpg" alt=""></div>
+      </div>
+    </article>
+    <article class="ss-step">
+      <div class="ss-copy">
+        <span class="ss-num">05</span>
+        <h2>For over 56 years, we have helped drivers in Anand find the right tyres, understand their options and get the tyre care their vehicles need.</h2>
+      </div>
+      <div class="ss-media" aria-hidden="true">
+        <div class="ss-photo"><img loading="lazy" decoding="async" src="images/shop-counter.jpg" alt=""></div>
+      </div>
+    </article>
+    <article class="ss-step ss-alt">
+      <div class="ss-copy">
+        <span class="ss-num">06</span>
+        <h2>Because a confident drive begins with the right foundation.</h2>
+          <p><a href="story.html" class="manifesto-link">Discover the Ronak story &rarr;</a></p>
+      </div>
+      <div class="ss-media" aria-hidden="true">
+        <div class="ss-photo"><img loading="lazy" decoding="async" src="images/shop-front.jpg" alt=""></div>
+      </div>
+    </article>
   </section>
 
   <div class="jaali on-dark" aria-hidden="true"></div>
@@ -535,24 +571,27 @@
     }, { threshold: 0.6 });
     document.querySelectorAll('.count-up').forEach(function (el) { countObserver.observe(el); });
 
-    // 2. Pinned storytelling: the section is extra tall. While you scroll through it the screen
-    //    holds still, and one picture and one line show at a time (a number and a thin bar track progress).
+    // 2. Split story: the pictures drift a little as you scroll, and each line fades in when it comes into view.
     var manifesto = document.getElementById('manifesto');
-    var panels = document.querySelectorAll('.manifesto-panel');
-    var mImages = document.querySelectorAll('.manifesto-img');
-    var mCount = document.getElementById('manifestoCount');
-    var mBar = document.getElementById('manifestoBar');
+    var storySteps = document.querySelectorAll('.ss-step');
+    var storyImgs = document.querySelectorAll('.ss-photo img');
+    var lessMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (manifesto) { manifesto.classList.add('ss-ready'); }
+    // fade each step in once, the first time it is about 20% up the screen
+    var stepObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { entry.target.classList.add('in-view'); stepObserver.unobserve(entry.target); }
+      });
+    }, { threshold: 0.25 });
+    storySteps.forEach(function (step) { stepObserver.observe(step); });
     function updateManifesto() {
-      if (!manifesto) { return; }
-      var rect = manifesto.getBoundingClientRect();
-      var total = manifesto.offsetHeight - window.innerHeight;
-      var scrolled = Math.min(Math.max(-rect.top, 0), total);
-      var index = Math.min(panels.length - 1, Math.floor(scrolled / total * panels.length));
-      panels.forEach(function (panel, i) { panel.classList.toggle('active', i === index); });
-      var imgIndex = parseInt(panels[index].getAttribute('data-img'), 10);
-      mImages.forEach(function (img, i) { img.classList.toggle('active', i === imgIndex); });
-      mCount.textContent = '0' + (index + 1) + ' / 0' + panels.length;
-      mBar.style.width = (scrolled / total * 100) + '%';
+      if (lessMotion) { return; }
+      storyImgs.forEach(function (img) {
+        var box = img.parentNode.getBoundingClientRect();
+        // -1 when the picture is below the screen, +1 when it is above
+        var offset = (box.top + box.height / 2 - window.innerHeight / 2) / window.innerHeight;
+        img.style.transform = 'translateY(' + (offset * -6).toFixed(2) + '%) scale(1.12)';
+      });
     }
     updateManifesto();
 
