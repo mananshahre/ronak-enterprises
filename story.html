@@ -363,7 +363,7 @@
     }
   
     // Scroll-linked counters: the numbers climb as you scroll the band into view
-    // (and fall back if you scroll up). With "reduce motion" on, the real numbers just show.
+    // (they never count back down). With "reduce motion" on, the real numbers just show.
     var scrollCounters = document.querySelectorAll('.scroll-count');
     var wantsLessMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function updateScrollCounters() {
@@ -376,6 +376,10 @@
         var progress = (window.innerHeight * 0.95 - top) / (window.innerHeight * 0.5);
         progress = Math.max(0, Math.min(1, progress));
         if (wantsLessMotion) { progress = 1; }
+        // Count only once: remember the furthest point reached, so scrolling back up never lowers the number
+        var best = parseFloat(el.getAttribute('data-best')) || 0;
+        if (progress < best) { progress = best; }
+        el.setAttribute('data-best', progress);
         el.textContent = (target * progress).toFixed(decimals) + suffix;
       });
     }
