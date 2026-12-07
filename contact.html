@@ -96,7 +96,7 @@
           <div class="contact-icon">✉</div>
           <div>
             <b>Email</b>
-            <p>Shop email coming soon — for now, please call or visit us.</p>
+            <p><a href="mailto:ronaktyres@yahoo.co.in">ronaktyres@yahoo.co.in</a></p>
           </div>
         </div>
 
@@ -244,7 +244,7 @@
 
     // Enquiry form: check the details before anything is sent (Module 7: events + DOM feedback)
     var form = document.getElementById('enquiryForm');
-    var status = document.getElementById('formStatus');
+    var formMessage = document.getElementById('formStatus');
 
     form.addEventListener('submit', function (event) {
       event.preventDefault(); // stop the page from reloading
@@ -253,20 +253,20 @@
       var digits = phone.replace(/[^0-9]/g, ''); // keep only the numbers
 
       if (name.length < 2) {
-        status.textContent = 'Please tell us your name, so we know whom to ask for.';
-        status.className = 'form-status error';
+        formMessage.textContent = 'Please tell us your name, so we know whom to ask for.';
+        formMessage.className = 'form-status error';
         return;
       }
       if (digits.length < 10) {
-        status.textContent = 'That phone number looks short. A 10-digit mobile number works best.';
-        status.className = 'form-status error';
+        formMessage.textContent = 'That phone number looks short. A 10-digit mobile number works best.';
+        formMessage.className = 'form-status error';
         return;
       }
       // Send the enquiry to the shop's email through FormSubmit (a free form service for static sites)
       var sendButton = form.querySelector('button[type="submit"]');
       sendButton.disabled = true;
-      status.textContent = 'Sending...';
-      status.className = 'form-status';
+      formMessage.textContent = 'Sending...';
+      formMessage.className = 'form-status';
 
       var details = {
         name: name,
@@ -285,16 +285,16 @@
         .then(function (response) { return response.json(); })
         .then(function (result) {
           if (result.success === 'true' || result.success === true) {
-            status.textContent = 'Thank you, ' + name + '. Your enquiry has been sent. We will call you back soon.';
-            status.className = 'form-status success';
+            formMessage.textContent = 'Thank you, ' + name + '. Your enquiry has been sent. We will call you back soon.';
+            formMessage.className = 'form-status success';
             form.reset();
           } else {
             throw new Error('not sent');
           }
         })
         .catch(function () {
-          status.textContent = 'Sorry, that did not go through. Please call +91 98791 45577 and we will note your enquiry right away.';
-          status.className = 'form-status error';
+          formMessage.textContent = 'Sorry, that did not go through. Please call +91 98791 45577 and we will note your enquiry right away.';
+          formMessage.className = 'form-status error';
         })
         .then(function () { sendButton.disabled = false; });
     });
