@@ -1,0 +1,23 @@
+/* v35 additions: hero is a bold headline, one small line and two buttons; plus-mark tools button */
+.hero-title { font-size: clamp(2.6rem, 7vw, 5.6rem); line-height: 1.02; max-width: 12ch; }
+.hero .hero-sub { font-size: 1.05rem; letter-spacing: .02em; margin: 14px 0 26px; max-width: 34ch; }
+.tools-fab.open .tools-main { transform: rotate(45deg); }
+
+/* header: thin divider and a years mark beside the logo */
+.brand-divider { width: 1px; height: 28px; background: rgba(192,160,98,.7); display: block; }
+.years-mark { color: #dcc79b; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; line-height: 1.1; }
+.years-mark b { font-size: 1.05rem; letter-spacing: 0; color: #fff; margin-right: 2px; }
+@media (max-width: 480px) { .brand-mark { gap: 8px; } .years-mark .yrs { display: none; } .years-mark b { font-size: .85rem; } .brand-divider { height: 22px; } .brand-logo { height: 32px; } }
+
+.years-badge { height: 54px; width: auto; display: block; }
+@media (max-width: 480px) { .years-badge { height: 34px; } }
+
+.scroll-count { font-variant-numeric: tabular-nums; }
+
+/* hero layout B: left, vertically centred, gold accent */
+.hero-photo { display:flex !important; align-items:center; min-height: 100vh; }
+.hero-photo .hero-inner { max-width: 1140px !important; width:100%; margin: 0 auto !important; padding: 120px 28px !important; }
+.hero-photo .hero-title { max-width: 11ch; font-size: clamp(2.8rem, 7.4vw, 6.2rem); line-height: .98; letter-spacing:-.01em; }
+.hero-photo .hero-title em { font-style: normal; color:#dcc79b; }
+.hero-photo .hero-sub { margin: 26px 0 32px; padding-left: 16px; border-left: 3px solid #c0a062; max-width: 30ch; font-size: 1.08rem; color: rgba(255,255,255,.88); }
+.hero-photo .hero-shade { background: linear-gradient(95deg, rgba(6,13,23,.92) 0%, rgba(6,13,23,.7) 40%, rgba(6,13,23,.15) 75%), linear-gradient(0deg, rgba(6,13,23,.7) 0%, rgba(6,13,23,0) 30%); }
