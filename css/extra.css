@@ -25,3 +25,52 @@
 /* hero: text and images cannot be selected or dragged (buttons and links still work) */
 .hero, .hero * { -webkit-user-select: none; user-select: none; }
 .hero img { -webkit-user-drag: none; }
+
+/* ---------- split story (Home, "Why Ronak exists"): text on one side, diagonal picture on the other ---------- */
+.split-story { position: relative; overflow: hidden; color: #fff; background: linear-gradient(160deg, #0b1726 0%, #060d17 55%, #0b1726 100%); padding: 56px 0 24px; }
+.split-story::before { content: ""; position: absolute; inset: 0; background: radial-gradient(60% 40% at 15% 20%, rgba(192,160,98,.10), transparent 70%); pointer-events: none; }
+.ss-intro { position: relative; text-align: center; padding: 0 24px 24px; }
+.ss-intro img { width: min(340px, 70vw); display: block; margin: 0 auto 18px; }
+.ss-intro .kicker { color: var(--gold); margin: 0; }
+.ss-step { position: relative; display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-height: 88vh; }
+.ss-copy { position: relative; z-index: 2; padding: 40px 5vw 40px 9vw; max-width: 640px; justify-self: end; }
+.ss-step.ss-alt .ss-copy { order: 2; justify-self: start; padding: 40px 9vw 40px 5vw; }
+.ss-num { display: block; font-size: 15px; letter-spacing: 4px; color: var(--gold); margin-bottom: 18px; }
+.ss-num::after { content: ""; display: block; width: 56px; height: 2px; background: var(--gold); margin-top: 14px; }
+.ss-copy h2 { color: #fff; font-size: clamp(28px, 3.3vw, 48px); line-height: 1.18; margin: 0; }
+.ss-copy .manifesto-link { display: inline-block; margin-top: 24px; }
+/* the picture: a gold frame cut on a slant, with the photo inside it */
+.ss-media { position: relative; height: 88vh; background: var(--gold); clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%); }
+.ss-step.ss-alt .ss-media { order: 1; clip-path: polygon(0 0, 86% 0, 100% 100%, 0 100%); }
+.ss-photo { position: absolute; inset: 0; overflow: hidden; clip-path: polygon(calc(14% + 3px) 0, 100% 0, 100% 100%, 3px 100%); background: #0b1726; }
+.ss-step.ss-alt .ss-photo { clip-path: polygon(0 0, calc(86% - 3px) 0, calc(100% - 3px) 100%, 0 100%); }
+.ss-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.12); will-change: transform; }
+.ss-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(6,13,23,.45), rgba(6,13,23,0) 40%); }
+.ss-step.ss-alt .ss-photo::after { background: linear-gradient(270deg, rgba(6,13,23,.45), rgba(6,13,23,0) 40%); }
+/* fade in (only when the script has run) */
+.ss-ready .ss-copy { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s ease; }
+.ss-ready .ss-step.in-view .ss-copy { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .ss-ready .ss-copy { opacity: 1; transform: none; transition: none; } .ss-photo img { transform: none; } }
+/* phone: picture on top with a slanted bottom edge, text under it */
+@media (max-width: 800px) {
+  .split-story { padding-top: 40px; }
+  .ss-step, .ss-step.ss-alt { grid-template-columns: 1fr; min-height: 0; margin-bottom: 8px; }
+  .ss-media, .ss-step.ss-alt .ss-media { order: 1; height: 48vh; clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%); }
+  .ss-photo, .ss-step.ss-alt .ss-photo { clip-path: polygon(0 0, 100% 0, 100% calc(90% - 3px), 0 calc(100% - 3px)); }
+  .ss-photo::after, .ss-step.ss-alt .ss-photo::after { background: linear-gradient(0deg, rgba(6,13,23,.5), rgba(6,13,23,0) 40%); }
+  .ss-copy, .ss-step.ss-alt .ss-copy { order: 2; justify-self: stretch; max-width: none; padding: 20px 26px 44px; }
+  .ss-copy h2 { font-size: clamp(25px, 7vw, 34px); }
+}
+
+/* slightly smaller nav bar (fine trimming only) */
+.nav-bar { padding-top: 11px; padding-bottom: 11px; }
+.brand-logo { height: 38px; }
+.years-badge { height: 46px; }
+.brand-divider { height: 24px; }
+.nav-links a { font-size: 15px; padding-bottom: 3px; }
+@media (max-width: 480px) {
+  .nav-bar { padding-top: 9px; padding-bottom: 9px; }
+  .brand-logo { height: 28px; }
+  .years-badge { height: 30px; }
+  .brand-divider { height: 20px; }
+}
