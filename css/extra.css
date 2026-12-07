@@ -68,3 +68,33 @@
   .years-badge { height: 30px; }
   .brand-divider { height: 20px; }
 }
+
+/* ---------- "Talk to Ronak" section: dark, numbered list that opens in place ---------- */
+.ra-section { background: linear-gradient(160deg, #0a1526 0%, #05080f 100%); color: #fff; padding: 110px 0; }
+.ra-grid { display: grid; grid-template-columns: 0.9fr 1.3fr; gap: 72px; align-items: start; }
+.ra-section h2 { color: #fff; }
+.ra-section .lede { color: rgba(255,255,255,.82); }
+.ra-section .kicker { color: #d8b872; }
+.ra-note { margin-top: 28px; padding-left: 16px; border-left: 2px solid #c9a24a; color: rgba(255,255,255,.7); font-size: 16px; line-height: 1.6; }
+.ra-list { border-top: 1px solid rgba(201,162,74,.4); }
+.ra-row { border-bottom: 1px solid rgba(201,162,74,.4); }
+.ra-head { width: 100%; display: flex; align-items: center; gap: 22px; padding: 26px 4px; background: none; border: 0; color: #fff; cursor: pointer; text-align: left; font: inherit; }
+.ra-num { font-size: 15px; letter-spacing: 2px; color: #c9a24a; font-weight: 700; min-width: 30px; }
+.ra-title { flex: 1; font-size: clamp(20px, 2.2vw, 28px); font-weight: 700; line-height: 1.25; transition: color .25s, transform .25s; }
+.ra-head:hover .ra-title { color: #e0b95a; transform: translateX(6px); }
+.ra-plus { position: relative; width: 22px; height: 22px; flex: none; }
+.ra-plus::before, .ra-plus::after { content: ""; position: absolute; left: 0; top: 10px; width: 22px; height: 2px; background: #c9a24a; transition: transform .3s; }
+.ra-plus::after { transform: rotate(90deg); }
+.ra-row.open .ra-plus::after { transform: rotate(0deg); }
+.ra-row.open .ra-title { color: #e0b95a; }
+.ra-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s ease; }
+.ra-row.open .ra-body { grid-template-rows: 1fr; }
+.ra-body-inner { overflow: hidden; padding-left: 56px; }
+.ra-body p { color: rgba(255,255,255,.88); font-size: 18px; line-height: 1.65; margin: 0 0 6px; max-width: 560px; }
+.ra-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0 30px !important; }
+@media (max-width: 860px) {
+  .ra-section { padding: 70px 0; }
+  .ra-grid { grid-template-columns: 1fr; gap: 36px; }
+  .ra-head { gap: 14px; padding: 20px 2px; }
+  .ra-body-inner { padding-left: 0; }
+}
