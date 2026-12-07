@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600;125,700;125,800;125,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="images/re-mark.png">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/extra.css">
 </head>
 <body data-room="story">
   <div class="scroll-progress" id="scrollProgress"></div>
@@ -34,6 +35,8 @@
         <nav class="nav-bar">
       <a href="index.html" class="brand-mark">
         <img src="images/re-logo-head.png" alt="Ronak Enterprises" class="brand-logo">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <img class="years-badge" src="images/badge-55.png" alt="Years of trust and partnership">
       </a>
       <input type="checkbox" id="nav-toggle" class="nav-toggle">
       <label for="nav-toggle" class="nav-toggle-label">☰</label>
@@ -90,10 +93,10 @@
   <section class="section">
     <div class="wrap">
       <div class="stats-row">
-        <div class="stat"><b>56<span>+</span></b><span>years on Sardar Gunj Road</span></div>
+        <div class="stat"><b class="scroll-count" data-count="55" data-suffix="+">55+</b><span>years on Sardar Gunj Road</span></div>
         <div class="stat"><b>1970</b><span>the year the shop opened</span></div>
-        <div class="stat"><b>8</b><span>trusted tyre brands</span></div>
-        <div class="stat"><b>4.8<span>★</span></b><span>from 335 Google reviews</span></div>
+        <div class="stat"><b class="scroll-count" data-count="8">8</b><span>trusted tyre brands</span></div>
+        <div class="stat"><b class="scroll-count" data-count="4.8" data-decimals="1" data-suffix="★">4.8★</b><span>from 335 Google reviews</span></div>
       </div>
     </div>
   </section>
@@ -358,6 +361,27 @@
         toolsMain.setAttribute('aria-expanded', open);
       });
     }
+  
+    // Scroll-linked counters: the numbers climb as you scroll the band into view
+    // (and fall back if you scroll up). With "reduce motion" on, the real numbers just show.
+    var scrollCounters = document.querySelectorAll('.scroll-count');
+    var wantsLessMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function updateScrollCounters() {
+      scrollCounters.forEach(function (el) {
+        var target = parseFloat(el.getAttribute('data-count'));
+        var decimals = parseInt(el.getAttribute('data-decimals'), 10) || 0;
+        var suffix = el.getAttribute('data-suffix') || '';
+        var top = el.getBoundingClientRect().top;
+        // 0 when the number is at the bottom of the screen, 1 once it is about 45% up the screen
+        var progress = (window.innerHeight * 0.95 - top) / (window.innerHeight * 0.5);
+        progress = Math.max(0, Math.min(1, progress));
+        if (wantsLessMotion) { progress = 1; }
+        el.textContent = (target * progress).toFixed(decimals) + suffix;
+      });
+    }
+    window.addEventListener('scroll', updateScrollCounters);
+    window.addEventListener('resize', updateScrollCounters);
+    updateScrollCounters();
   </script>
 </body>
 </html>
