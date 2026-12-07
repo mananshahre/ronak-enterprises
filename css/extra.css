@@ -21,3 +21,7 @@
 .hero-photo .hero-title em { font-style: normal; color:#dcc79b; }
 .hero-photo .hero-sub { margin: 26px 0 32px; padding-left: 16px; border-left: 3px solid #c0a062; max-width: 30ch; font-size: 1.08rem; color: rgba(255,255,255,.88); }
 .hero-photo .hero-shade { background: linear-gradient(95deg, rgba(6,13,23,.92) 0%, rgba(6,13,23,.7) 40%, rgba(6,13,23,.15) 75%), linear-gradient(0deg, rgba(6,13,23,.7) 0%, rgba(6,13,23,0) 30%); }
+
+/* hero: text and images cannot be selected or dragged (buttons and links still work) */
+.hero, .hero * { -webkit-user-select: none; user-select: none; }
+.hero img { -webkit-user-drag: none; }
