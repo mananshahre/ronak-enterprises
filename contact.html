@@ -285,9 +285,11 @@
         .then(function (response) { return response.json(); })
         .then(function (result) {
           if (result.success === 'true' || result.success === true) {
-            formMessage.textContent = 'Thank you, ' + name + '. Your enquiry has been sent. We will call you back soon.';
-            formMessage.className = 'form-status success';
+            formMessage.textContent = '';
+            formMessage.className = 'form-status';
             form.reset();
+            // a plain browser alert, shown only here, when the send really worked
+            alert('Thank you for reaching out to Ronak Enterprises. We will get back to you as soon as possible.');
           } else {
             throw new Error('not sent');
           }
