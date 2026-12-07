@@ -262,9 +262,41 @@
         status.className = 'form-status error';
         return;
       }
-      status.textContent = 'Thank you, ' + name + '. The shop email is not connected yet, so please call +91 98791 45577 and we will note your enquiry right away.';
-      status.className = 'form-status success';
-      form.reset();
+      // Send the enquiry to the shop's email through FormSubmit (a free form service for static sites)
+      var sendButton = form.querySelector('button[type="submit"]');
+      sendButton.disabled = true;
+      status.textContent = 'Sending...';
+      status.className = 'form-status';
+
+      var details = {
+        name: name,
+        phone: phone,
+        vehicle: document.getElementById('vehicle').value,
+        message: document.getElementById('message').value.trim(),
+        _subject: 'New website enquiry from ' + name,
+        _template: 'table'
+      };
+
+      fetch('https://formsubmit.co/ajax/ronaktyres@yahoo.co.in', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(details)
+      })
+        .then(function (response) { return response.json(); })
+        .then(function (result) {
+          if (result.success === 'true' || result.success === true) {
+            status.textContent = 'Thank you, ' + name + '. Your enquiry has been sent. We will call you back soon.';
+            status.className = 'form-status success';
+            form.reset();
+          } else {
+            throw new Error('not sent');
+          }
+        })
+        .catch(function () {
+          status.textContent = 'Sorry, that did not go through. Please call +91 98791 45577 and we will note your enquiry right away.';
+          status.className = 'form-status error';
+        })
+        .then(function () { sendButton.disabled = false; });
     });
 
     // Music is ON by default. Browsers refuse sound until the visitor interacts,
