@@ -68,9 +68,3 @@
   .years-badge { height: 30px; }
   .brand-divider { height: 20px; }
 }
-
-/* mailto fallback button on the contact form */
-#mailFallback[hidden]{display:none}
-#mailFallback{margin-top:14px;display:inline-block}
-/* the form sits on a white card, so the fallback button needs dark text and a gold outline */
-#mailFallback{background:#0b1730;color:#e0b95a;border:1.5px solid #c9a24a;box-shadow:none;padding:16px 28px;text-align:center}
