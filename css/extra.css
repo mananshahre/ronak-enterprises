@@ -98,3 +98,15 @@
   .ra-head { gap: 14px; padding: 20px 2px; }
   .ra-body-inner { padding-left: 0; }
 }
+
+/* Preloader: the tyre stays in the centre and spins like a wheel.
+   No rolling across the screen, and no logo or text sliding in from the left. */
+.preloader-line, .preloader-line2, .preloader-logo, .preloader-text, .preloader-sub { display: none; }
+.preloader-scene { height: auto; padding: 0; display: flex; justify-content: center; align-items: center; }
+.preloader-tyre { left: 0; bottom: 0; width: 160px; height: 160px; animation: none; }
+.preloader-tyre svg { animation: ra-wheel-spin 0.9s linear infinite; }
+.preloader-hub { animation: none; }
+@keyframes ra-wheel-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
