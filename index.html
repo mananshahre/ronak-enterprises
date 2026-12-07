@@ -96,67 +96,48 @@
     </div>
   </section>
 
-  <!-- 03 Why Ronak exists: split story. Each step has a line of text on one side and a picture on the other, cut on a diagonal. The picture drifts a little as you scroll. -->
-  <section class="split-story" id="manifesto">
-    <div class="ss-intro">
-      <img src="images/re-logo-full.png" alt="Ronak Enterprises. Your trusted comfort and tyre partner in Charotar.">
-      <p class="kicker">03 &middot; Why Ronak exists</p>
-    </div>
-    <article class="ss-step">
-      <div class="ss-copy">
-        <span class="ss-num">01</span>
-        <h2>A good drive begins where your car meets the road.</h2>
-      </div>
-      <div class="ss-media" aria-hidden="true">
-        <div class="ss-photo"><img src="images/ai-night-drive.jpg" alt=""></div>
-      </div>
-    </article>
-    <article class="ss-step ss-alt">
-      <div class="ss-copy">
-        <span class="ss-num">02</span>
-        <h2>Your tyres are your vehicle&rsquo;s only connection to the road.</h2>
-      </div>
-      <div class="ss-media" aria-hidden="true">
-        <div class="ss-photo"><img loading="lazy" decoding="async" src="images/drive-pov.jpg" alt=""></div>
-      </div>
-    </article>
-    <article class="ss-step">
-      <div class="ss-copy">
-        <span class="ss-num">03</span>
-        <h2>Their selection, condition and care matter every time you drive.</h2>
-      </div>
-      <div class="ss-media" aria-hidden="true">
-        <div class="ss-photo"><img loading="lazy" decoding="async" src="images/tyre-closeup.jpg" alt=""></div>
-      </div>
-    </article>
-    <article class="ss-step ss-alt">
-      <div class="ss-copy">
-        <span class="ss-num">04</span>
-        <h2><em class="brand-word">Ronak</em> exists to make those decisions simpler.</h2>
-      </div>
-      <div class="ss-media" aria-hidden="true">
-        <div class="ss-photo"><img loading="lazy" decoding="async" src="images/mechanic-hands.jpg" alt=""></div>
-      </div>
-    </article>
-    <article class="ss-step">
-      <div class="ss-copy">
-        <span class="ss-num">05</span>
-        <h2>For over 56 years, we have helped drivers in Anand find the right tyres, understand their options and get the tyre care their vehicles need.</h2>
-      </div>
-      <div class="ss-media" aria-hidden="true">
-        <div class="ss-photo"><img loading="lazy" decoding="async" src="images/shop-counter.jpg" alt=""></div>
-      </div>
-    </article>
-    <article class="ss-step ss-alt">
-      <div class="ss-copy">
-        <span class="ss-num">06</span>
-        <h2>Because a confident drive begins with the right foundation.</h2>
+  <!-- 03 Why Ronak exists: one pinned screen. The picture stays still and the story changes as you scroll. -->
+  <section class="story-pin" id="manifesto">
+    <div class="sp-sticky">
+      <img class="sp-bg" id="spBg" src="images/ai-night-drive.jpg" alt="" aria-hidden="true">
+      <div class="sp-shade"></div>
+      <svg class="sp-ring" id="spRing" viewBox="0 0 100 100" fill="none" stroke="#c0a062" aria-hidden="true"><circle cx="50" cy="50" r="48" stroke-width="0.35"/><circle cx="50" cy="50" r="38" stroke-width="0.35" stroke-dasharray="1 2.4"/><circle cx="50" cy="50" r="28" stroke-width="0.35"/><path d="M50 2v96M2 50h96M16 16l68 68M84 16L16 84" stroke-width="0.2"/></svg>
+      <div class="sp-stage">
+        <div class="sp-beat active">
+          <p class="sp-label">01 &middot; The road</p>
+          <h2>A good drive begins where your car meets the road.</h2>
+          <p class="sp-line">Every kilometre starts at the tyre.</p>
+        </div>
+        <div class="sp-beat">
+          <p class="sp-label">02 &middot; The connection</p>
+          <h2>Your tyres are your vehicle&rsquo;s only connection to the road.</h2>
+          <p class="sp-line">Grip, braking and comfort all pass through them.</p>
+        </div>
+        <div class="sp-beat">
+          <p class="sp-label">03 &middot; The care</p>
+          <h2>Their selection, condition and care matter every time you drive.</h2>
+          <p class="sp-line">Tread, pressure and alignment are worth a check before any long journey.</p>
+        </div>
+        <div class="sp-beat">
+          <p class="sp-label">04 &middot; The shop</p>
+          <h2><em class="brand-word">Ronak</em> exists to make those decisions simpler.</h2>
+          <p class="sp-line">A family tyre shop on Sardar Gunj Road, Anand, with Michelin and Bridgestone Select stores.</p>
+          <p class="sp-chip">8 tyre brands &middot; 2 certified stores</p>
+        </div>
+        <div class="sp-beat">
+          <p class="sp-label">05 &middot; The years</p>
+          <h2>For over 56 years, we have helped drivers in Anand.</h2>
+          <p class="sp-line">Find the right tyres, understand their options and get the tyre care their vehicles need.</p>
+          <p class="sp-chip">Since the 1970s &middot; 4.8&#9733; from 335 Google reviews</p>
+        </div>
+        <div class="sp-beat">
+          <p class="sp-label">06 &middot; The foundation</p>
+          <h2>Because a confident drive begins with the right foundation.</h2>
           <p><a href="story.html" class="manifesto-link">Discover the Ronak story &rarr;</a></p>
+        </div>
+        <div class="sp-dots" id="spDots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
       </div>
-      <div class="ss-media" aria-hidden="true">
-        <div class="ss-photo"><img loading="lazy" decoding="async" src="images/shop-front.jpg" alt=""></div>
-      </div>
-    </article>
+    </div>
   </section>
 
   <div class="jaali on-dark" aria-hidden="true"></div>
@@ -571,27 +552,23 @@
     }, { threshold: 0.6 });
     document.querySelectorAll('.count-up').forEach(function (el) { countObserver.observe(el); });
 
-    // 2. Split story: the pictures drift a little as you scroll, and each line fades in when it comes into view.
+    // 2. Story section: one screen that stays pinned. As you scroll through the tall section,
+    //    one short beat of the story shows at a time, and the picture and ring move a little.
     var manifesto = document.getElementById('manifesto');
-    var storySteps = document.querySelectorAll('.ss-step');
-    var storyImgs = document.querySelectorAll('.ss-photo img');
-    var lessMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (manifesto) { manifesto.classList.add('ss-ready'); }
-    // fade each step in once, the first time it is about 20% up the screen
-    var stepObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) { entry.target.classList.add('in-view'); stepObserver.unobserve(entry.target); }
-      });
-    }, { threshold: 0.25 });
-    storySteps.forEach(function (step) { stepObserver.observe(step); });
+    var beats = document.querySelectorAll('.sp-beat');
+    var spDots = document.querySelectorAll('#spDots span');
+    var spBg = document.getElementById('spBg');
+    var spRing = document.getElementById('spRing');
     function updateManifesto() {
-      if (lessMotion) { return; }
-      storyImgs.forEach(function (img) {
-        var box = img.parentNode.getBoundingClientRect();
-        // -1 when the picture is below the screen, +1 when it is above
-        var offset = (box.top + box.height / 2 - window.innerHeight / 2) / window.innerHeight;
-        img.style.transform = 'translateY(' + (offset * -6).toFixed(2) + '%) scale(1.12)';
-      });
+      if (!manifesto) { return; }
+      var rect = manifesto.getBoundingClientRect();
+      var total = manifesto.offsetHeight - window.innerHeight;
+      var progress = Math.min(Math.max(-rect.top / total, 0), 1);
+      var index = Math.min(beats.length - 1, Math.floor(progress * beats.length));
+      beats.forEach(function (beat, i) { beat.classList.toggle('active', i === index); });
+      spDots.forEach(function (dot, i) { dot.classList.toggle('on', i <= index); });
+      spBg.style.transform = 'scale(' + (1.04 + progress * 0.1).toFixed(3) + ')';
+      spRing.style.transform = 'translateY(-50%) rotate(' + (progress * 140).toFixed(1) + 'deg)';
     }
     updateManifesto();
 
