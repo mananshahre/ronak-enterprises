@@ -31,7 +31,7 @@
 .sp-sticky { position: sticky; top: 0; height: 100vh; overflow: hidden; }
 .sp-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.04); will-change: transform; }
 .sp-shade { position: absolute; inset: 0; background: linear-gradient(95deg, rgba(6,13,23,.94) 0%, rgba(6,13,23,.78) 45%, rgba(6,13,23,.35) 100%), linear-gradient(0deg, rgba(6,13,23,.75), rgba(6,13,23,0) 35%); }
-.sp-ring { position: absolute; right: -8vw; top: 50%; width: min(60vw, 720px); transform: translateY(-50%); opacity: .55; will-change: transform; pointer-events: none; }
+.sp-ring { position: absolute; right: -8vw; top: 50%; width: min(60vw, 720px); transform: translateY(-50%); opacity: .75; will-change: transform; pointer-events: none; }
 .sp-stage { position: relative; height: 100%; max-width: 1140px; margin: 0 auto; padding: 0 28px; }
 .sp-beat { position: absolute; left: 28px; right: 28px; top: 50%; max-width: 640px; opacity: 0; transform: translateY(-46%); transition: opacity .6s ease, transform .6s ease; pointer-events: none; }
 .sp-beat.active { opacity: 1; transform: translateY(-50%); pointer-events: auto; }
@@ -68,3 +68,9 @@
   .years-badge { height: 30px; }
   .brand-divider { height: 20px; }
 }
+
+/* mailto fallback button on the contact form */
+#mailFallback[hidden]{display:none}
+#mailFallback{margin-top:14px;display:inline-block}
+/* the form sits on a white card, so the fallback button needs dark text and a gold outline */
+#mailFallback{background:#0b1730;color:#e0b95a;border:1.5px solid #c9a24a;box-shadow:none;padding:16px 28px;text-align:center}
