@@ -22,7 +22,7 @@
 
 /* Our Story hero: shop photo with a dark gradient, strongest behind the headline (left) and lighter to the right */
 .page-hero-photo { min-height: 475px; }
-.page-hero-photo .story-hero-img { object-fit: cover; object-position: 88% 66%; transform: scale(1.45); transform-origin: 40% 72%; }
+.page-hero-photo .story-hero-img { object-fit: cover; object-position: 88% 54%; transform: scale(1.05); transform-origin: 60% 50%; }
 .page-hero-photo .hero-shade { background: linear-gradient(90deg, rgba(6,13,23,.86) 0%, rgba(6,13,23,.68) 30%, rgba(6,13,23,.28) 62%, rgba(6,13,23,.05) 100%), linear-gradient(0deg, rgba(6,13,23,.45) 0%, rgba(6,13,23,0) 35%); }
 @media (max-width: 900px) { .page-hero-photo { min-height: 360px; } }
 @media (max-width: 800px) { .page-hero-photo .hero-shade { background: linear-gradient(180deg, rgba(6,13,23,.85) 0%, rgba(6,13,23,.7) 55%, rgba(6,13,23,.4) 100%); } }
@@ -40,3 +40,8 @@
   .tl-photos.two { grid-template-columns: 1fr; }
   .tl-photos .shop-photo { height: 200px; }
 }
+
+/* Next fifty years: plain navy band, no image */
+.dream-plain { min-height: 0; background: linear-gradient(135deg, #060d17 0%, #0b1626 60%, #14253d 100%); }
+.dream-plain .dream-overlay { background: none; padding: 90px 0 80px; }
+.dream-plain .dream-caption { color: rgba(232,236,243,.85); font-size: 17px; max-width: 640px; line-height: 1.7; }
