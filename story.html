@@ -16,7 +16,6 @@
 <body data-room="story">
   <div class="scroll-progress" id="scrollProgress"></div>
 
-  <!-- Preloader: a rolling tyre on navy, text coming across (pure CSS) -->
   <div class="preloader" aria-hidden="true">
     <div class="preloader-scene">
       <div class="preloader-tyre">
@@ -30,7 +29,6 @@
       <img src="images/re-logo-full.png" alt="Ronak Enterprises — Your Trusted Comfort &amp; Tyre Partner in Charotar" class="preloader-logo">
     </div>
   </div>
-
 
   <header class="site-header">
         <nav class="nav-bar">
@@ -113,7 +111,6 @@
       </div>
     </div>
   </section>
-
 
 <section class="dream-band dream-plain dream-heart">
     <svg class="heart-wheel" viewBox="0 0 100 100" fill="none" stroke="#c0a062" aria-hidden="true">
@@ -285,9 +282,6 @@
     </div>
   </footer>
 
-
-
-  <!-- v17: one round tools button. Click it and it turns, opening Call, WhatsApp, Maps and Contact -->
   <div class="tools-fab" id="toolsFab">
     <div class="tools-list" id="toolsList">
       <a href="tel:+919879145577" aria-label="Call the shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>Call</span></a>
@@ -307,17 +301,11 @@
     </svg>
   </button>
 
-  <!-- Background music: a soft loop composed for this site (self-made, no licence needed).
-       Browsers allow sound only after you interact with a page, so the music
-       starts on your first click anywhere. The speaker button pauses/resumes it. -->
   <audio id="bgMusic" src="audio/smooth-ride.mp3" loop preload="auto"></audio>
   <script>
-    /* Course concepts used on this page (IIMB Website Development):
-       Module 6 - variables, control flow, functions
-       Module 7 - selecting elements, changing styles and classes, event listeners */
+    
     // Music is ON by default. Browsers refuse sound until the visitor interacts,
     // so we try straight away, and if blocked we start on the first click, key press or touch.
-    // The choice (on/off) and the position are remembered between pages and tabs (localStorage).
     var music = document.getElementById('bgMusic');
     var toggle = document.getElementById('musicToggle');
     music.volume = 0.45;
@@ -333,7 +321,7 @@
         attempt.then(function () {
           started = true;
           toggle.classList.add('playing');
-        }).catch(function () { /* blocked: wait for a first interaction */ });
+        }).catch(function () {  });
       }
     }
     startMusic();
@@ -343,7 +331,6 @@
     window.addEventListener('pagehide', function () {
       localStorage.setItem('musicTime', music.currentTime);
     });
-    // also save the position every second, because pagehide is not always fired
     music.addEventListener('timeupdate', function () {
       localStorage.setItem('musicTime', music.currentTime);
     });
@@ -363,7 +350,6 @@
         toggle.classList.remove('playing');
       }
     });
-    // Scroll button: points down at the top of the page, flips up once you scroll (Module 7: events)
     var toTop = document.getElementById('toTop');
     function updateScrollBtn() {
       toTop.classList.toggle('down', window.scrollY < 500);
@@ -378,7 +364,6 @@
       }
     });
 
-    // Reveal on scroll: sections fade up gently as you reach them
     var revealObserver = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
@@ -392,8 +377,6 @@
       revealObserver.observe(el);
     });
 
-
-    // Scroll motion: progress bar on top, hero photo drifts slower than the page
     var progress = document.getElementById('scrollProgress');
     var heroBg = document.getElementById('heroBg');
     window.addEventListener('scroll', function () {
@@ -402,7 +385,6 @@
       if (heroBg) { heroBg.style.transform = 'translateY(' + (window.scrollY * 0.3) + 'px) scale(1.08)'; }
     });
 
-    // Review arrows (home page): nudge the row left and right
     var scroller = document.getElementById('reviewsScroller');
     if (scroller) {
       document.getElementById('revPrev').addEventListener('click', function () {
@@ -413,8 +395,6 @@
       });
     }
 
-  
-    // v17: the tools button. One click opens the list and turns the button.
     var toolsFab = document.getElementById('toolsFab');
     var toolsMain = document.getElementById('toolsMain');
     if (toolsFab && toolsMain) {
@@ -424,8 +404,6 @@
       });
     }
   
-    // Stat counters: when the band scrolls into view, each number counts up once over about 1.5 seconds.
-    // (It is a normal timed animation, not tied to the scroll position.) With "reduce motion" on, the real numbers just show.
     var scrollCounters = document.querySelectorAll('.scroll-count');
     var wantsLessMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function showCount(el, progress) {
@@ -439,7 +417,7 @@
       function step(now) {
         if (start === null) { start = now; }
         var t = Math.min((now - start) / 1500, 1);
-        var eased = 1 - Math.pow(1 - t, 3); // starts fast, slows down at the end
+        var eased = 1 - Math.pow(1 - t, 3);
         showCount(el, eased);
         if (t < 1) { requestAnimationFrame(step); }
       }
