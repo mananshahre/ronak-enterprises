@@ -189,3 +189,11 @@
 .contact-hero-compact .contact-hero-split { grid-template-columns: 1fr; }
 .contact-hero-compact h1 { font-size: 44px; margin-bottom: 0; max-width: none; }
 .contact-hero-compact { padding: 56px 0; }
+
+/* contact header: big question line, smaller medium line under it */
+.contact-hero-compact h1 { font-size: 56px; margin-bottom: 8px; }
+.contact-hero-compact .contact-hero-sub { font-size: 24px; font-weight: 500; margin: 0; color: #fff; }
+@media (max-width: 720px) {
+  .contact-hero-compact h1 { font-size: 38px; }
+  .contact-hero-compact .contact-hero-sub { font-size: 20px; }
+    }
