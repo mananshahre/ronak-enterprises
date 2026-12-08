@@ -221,3 +221,7 @@
 /* Ronak seal on the soul photo: opaque, slightly bigger than the old ring */
 .soul-art .soul-stamp { width: 132px; right: -22px; bottom: -26px; opacity: 1; filter: drop-shadow(0 6px 14px rgba(11,22,38,.35)); }
 @media (max-width: 800px) { .soul-art .soul-stamp { width: 96px; right: -6px; bottom: -14px; } }
+
+/* Our soul: smaller heading (about two lines) and the added motto text */
+.soul-head { font-size: clamp(24px, 2.4vw, 34px); line-height: 1.25; max-width: 900px; }
+.soul-more { margin: 0 0 16px; font-size: 17px; line-height: 1.7; color: #3d4c60; }
