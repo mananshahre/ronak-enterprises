@@ -114,7 +114,6 @@
 
       <form class="enquiry" id="enquiryForm" novalidate>
         <h2 style="font-size: 26px;">Send an enquiry</h2>
-        <p class="form-note">Placeholder: this form will connect to the shop's email once it is confirmed. Until then, please call us directly.</p>
 
         <label for="name">Your name</label>
         <input type="text" id="name" name="name" placeholder="e.g. Rakesh Patel" required>
@@ -122,7 +121,13 @@
         <label for="phone">Phone number</label>
         <input type="tel" id="phone" name="phone" placeholder="So we can call you back" required>
 
-        <label for="vehicle">Your vehicle</label>
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="So we can write back" required>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="e.g. Tyre price for a Baleno" required>
+
+        <label for="vehicle">Vehicle class</label>
         <select id="vehicle" name="vehicle">
           <option>Car / SUV</option>
           <option>Motorcycle</option>
@@ -133,7 +138,7 @@
         </select>
 
         <label for="message">What do you need?</label>
-        <textarea id="message" name="message" placeholder="e.g. New tyres for a Baleno, mostly highway driving"></textarea>
+        <textarea id="message" name="message" placeholder="e.g. New tyres for a Baleno, mostly highway driving" required></textarea>
 
         <button type="submit">Send Enquiry</button>
         <p class="form-status" id="formStatus" role="status"></p>
@@ -277,37 +282,52 @@
         formMessage.className = 'form-status error';
         return;
       }
-      // Send the enquiry to the shop's email through FormSubmit (a free form service for static sites)
+      var email = document.getElementById('email').value.trim();
+      var subject = document.getElementById('subject').value.trim();
+      var messageText = document.getElementById('message').value.trim();
+      // a simple email check: something@something.something
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+        formMessage.textContent = 'Please enter a valid email address, so we can write back.';
+        formMessage.className = 'form-status error';
+        return;
+      }
+      if (subject.length < 3) {
+        formMessage.textContent = 'Please add a short subject for your enquiry.';
+        formMessage.className = 'form-status error';
+        return;
+      }
+      if (messageText.length < 3) {
+        formMessage.textContent = 'Please tell us what you need.';
+        formMessage.className = 'form-status error';
+        return;
+      }
+      // Send the enquiry to a Google Form (it collects the answers and emails the shop)
       var sendButton = form.querySelector('button[type="submit"]');
       sendButton.disabled = true;
       formMessage.textContent = 'Sending...';
       formMessage.className = 'form-status';
 
-      var details = {
-        name: name,
-        phone: phone,
-        vehicle: document.getElementById('vehicle').value,
-        message: document.getElementById('message').value.trim(),
-        _subject: 'New website enquiry from ' + name,
-        _template: 'table'
-      };
+      // each entry.number below is one question of the Google Form
+      var details = new URLSearchParams();
+      details.append('entry.1041538024', name);
+      details.append('entry.595923879', phone);
+      details.append('entry.1407724806', email);
+      details.append('entry.1278050377', subject);
+      details.append('entry.1096130930', document.getElementById('vehicle').value);
+      details.append('entry.395228353', messageText);
 
-      fetch('https://formsubmit.co/ajax/ronaktyres@yahoo.co.in', {
+      // no-cors: the browser sends the form but hides Google's reply, so a finished request means it was sent
+      fetch('https://docs.google.com/forms/d/e/1FAIpQLSeHZNcR43DAi1JctVMX01iSzC6_GGSWMCtNEUVSGDtpOTfh9w/formResponse', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(details)
+        mode: 'no-cors',
+        body: details
       })
-        .then(function (response) { return response.json(); })
-        .then(function (result) {
-          if (result.success === 'true' || result.success === true) {
-            formMessage.textContent = '';
-            formMessage.className = 'form-status';
-            form.reset();
-            // a plain browser alert, shown only here, when the send really worked
-            alert('Thank you for reaching out to Ronak Enterprises. We will get back to you as soon as possible.');
-          } else {
-            throw new Error('not sent');
-          }
+        .then(function () {
+          formMessage.textContent = '';
+          formMessage.className = 'form-status';
+          form.reset();
+          // a plain browser alert, shown only after the request went out
+          alert('Thank you for reaching out to Ronak Enterprises. We will get back to you as soon as possible.');
         })
         .catch(function () {
           formMessage.textContent = 'Sorry, that did not go through. Please call +91 98791 45577 and we will note your enquiry right away.';
