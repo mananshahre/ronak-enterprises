@@ -196,4 +196,18 @@
 @media (max-width: 720px) {
   .contact-hero-compact h1 { font-size: 38px; }
   .contact-hero-compact .contact-hero-sub { font-size: 20px; }
+}
+
+/* FAQ: list on the left, drawn illustrations in the empty space on the right */
+.faq-layout { display: grid; grid-template-columns: minmax(0, 820px) 1fr; gap: 48px; align-items: start; }
+.faq-art { position: sticky; top: 110px; display: grid; gap: 16px; max-width: 300px; }
+.faq-art figure { margin: 0; background: #fff; border: 1px solid rgba(11,22,38,.15); border-radius: 12px; padding: 12px 12px 8px; }
+.faq-art svg { width: 100%; height: auto; display: block; }
+.faq-art figcaption { text-align: center; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #3d4c60; padding-top: 6px; }
+.faq-art-note { margin: 0; font-size: 12px; color: #3d4c60; }
+@media (max-width: 1100px) {
+  .faq-layout { grid-template-columns: 1fr; gap: 24px; }
+  .faq-art { position: static; max-width: none; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .faq-art-note { grid-column: 1 / -1; }
+  .faq-art figcaption { font-size: 10px; letter-spacing: 1px; }
     }
