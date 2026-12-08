@@ -241,4 +241,7 @@
   .soul-quote { font-size: 21px; }
   .soul-art::before { left: -8px; top: -8px; right: 8px; bottom: 8px; }
   .soul-art .soul-stamp { width: 84px; right: -6px; bottom: -16px; }
-    }
+}
+
+/* Seal is now one image: it scales with the screen (smaller on phones, bigger on wide screens) */
+.soul-art img.soul-stamp { position: absolute; width: clamp(84px, 8.5vw, 124px); height: auto; aspect-ratio: 1 / 1; border-radius: 50%; object-fit: contain; right: clamp(-24px, -1.7vw, -6px); bottom: clamp(-28px, -2vw, -16px); box-shadow: none; filter: drop-shadow(0 6px 14px rgba(11,22,38,.35)); z-index: 2; }
