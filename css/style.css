@@ -1,8 +1,4 @@
-/* Ronak Enterprises — style.css (v3)
-   Brand soul: a premium tyre partner devoted to comfortable drives.
-   Palette (60/30/10): deep navy-to-black gradients 60, pure white 30, muted gold 10.
-   Supporting neutral: bluish grey.
-   Indian craft details: jaali lattice divider, spoked-wheel watermark. */
+
 
 :root {
   --navy: #0b1726;
@@ -55,8 +51,6 @@ a {
   margin: 0 auto;
   padding: 0 28px;
 }
-
-/* ---------- preloader (home only, pure CSS) ---------- */
 
 .preloader {
   position: fixed;
@@ -132,8 +126,6 @@ a {
 @keyframes preloader-away {
   to { opacity: 0; visibility: hidden; }
 }
-
-/* ---------- header ---------- */
 
 .site-header {
   background: linear-gradient(180deg, var(--navy-2), var(--navy));
@@ -230,8 +222,6 @@ a {
   line-height: 1;
 }
 
-/* ---------- hero ---------- */
-
 .hero {
   position: relative;
   min-height: 88vh;
@@ -322,8 +312,6 @@ a {
   background: rgba(255, 255, 255, 0.1);
 }
 
-/* ---------- jaali divider (Indian lattice motif) ---------- */
-
 .jaali {
   height: 26px;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Cpath d='M13 2 L24 13 L13 24 L2 13 Z' fill='none' stroke='%23c0a062' stroke-opacity='0.5' stroke-width='1'/%3E%3Ccircle cx='13' cy='13' r='1.6' fill='%23c0a062' fill-opacity='0.5'/%3E%3C/svg%3E");
@@ -335,8 +323,6 @@ a {
 .jaali.on-dark {
   opacity: 0.35;
 }
-
-/* ---------- sections ---------- */
 
 .section {
   padding: 110px 0;
@@ -424,8 +410,6 @@ a {
   color: #cfd9e4;
 }
 
-/* ---------- craft rows (light services) ---------- */
-
 .craft-list {
   max-width: 760px;
 }
@@ -461,8 +445,6 @@ a {
   min-width: 40px;
 }
 
-/* ---------- quiet brand row ---------- */
-
 .brand-row {
   text-align: center;
 }
@@ -492,8 +474,6 @@ a {
   font-size: 19px;
 }
 
-/* ---------- page hero (inner pages) ---------- */
-
 .page-hero {
   background: linear-gradient(150deg, var(--navy-2), var(--navy) 60%, var(--ink));
   color: var(--white);
@@ -514,8 +494,6 @@ a {
   max-width: 580px;
   font-size: 20px;
 }
-
-/* ---------- timeline (story) ---------- */
 
 .timeline {
   border-left: 3px solid var(--gold);
@@ -552,8 +530,6 @@ a {
   color: #4a5b71;
   font-size: 18px;
 }
-
-/* ---------- FAQ ---------- */
 
 .faq-list {
   max-width: 820px;
@@ -601,8 +577,6 @@ a {
   color: #3d4e63;
   font-size: 18px;
 }
-
-/* ---------- contact ---------- */
 
 .contact-grid {
   display: grid;
@@ -699,8 +673,6 @@ form.enquiry button:hover {
   margin-top: 10px;
 }
 
-/* ---------- footer ---------- */
-
 .site-footer {
   background: linear-gradient(180deg, var(--navy) 0%, var(--ink) 100%);
   color: var(--grey);
@@ -770,8 +742,6 @@ form.enquiry button:hover {
   position: relative;
 }
 
-/* ---------- logo assets ---------- */
-
 .brand-logo {
   height: 44px;
   width: auto;
@@ -834,8 +804,6 @@ form.enquiry button:hover {
   opacity: 0.9;
 }
 
-/* ---------- v5: drive strip ---------- */
-
 .drive-strip {
   background: var(--white);
   padding: 40px 0 84px;
@@ -872,8 +840,6 @@ form.enquiry button:hover {
 .drive-photo:hover img {
   transform: scale(1.05);
 }
-
-/* ---------- v5: reviews panel ---------- */
 
 .reviews-section {
   overflow: hidden;
@@ -987,8 +953,6 @@ form.enquiry button:hover {
   transform: translateY(-2px);
 }
 
-/* ---------- v7: tata-inspired trust cues ---------- */
-
 .strap-strip {
   background: var(--white);
   display: flex;
@@ -1091,8 +1055,6 @@ form.enquiry button:hover {
   border-left: 1px solid var(--line);
 }
 
-/* ---------- v6: brand logo grid ---------- */
-
 .brand-logos {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1124,8 +1086,6 @@ form.enquiry button:hover {
   object-fit: contain;
 }
 
-/* ---------- v6: cozy imagery ---------- */
-
 .warm-img,
 .drive-photo img,
 .split img {
@@ -1147,8 +1107,6 @@ form.enquiry button:hover {
   letter-spacing: 0.4px;
   margin-top: 14px;
 }
-
-/* ---------- v5: story page ---------- */
 
 .quote-band {
   background: linear-gradient(150deg, var(--navy-2), var(--ink));
@@ -1256,8 +1214,6 @@ form.enquiry button:hover {
   font-size: 16.5px;
 }
 
-/* ---------- v5: back to top + reveal ---------- */
-
 .to-top {
   position: fixed;
   right: 26px;
@@ -1305,8 +1261,6 @@ form.enquiry button:hover {
   opacity: 1;
   transform: translateY(0);
 }
-
-/* ---------- v4 craft details ---------- */
 
 ::selection {
   background: var(--gold);
@@ -1422,8 +1376,6 @@ form.enquiry button:hover {
   .music-toggle.playing { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
-
-/* ---------- responsive ---------- */
 
 @media (max-width: 900px) {
   .split, .contact-grid {
@@ -1608,9 +1560,6 @@ form.enquiry button:hover {
   }
 }
 
-
-/* ---------- v8: bolder pass ---------- */
-
 .scroll-progress {
   position: fixed;
   top: 0;
@@ -1759,9 +1708,6 @@ form.enquiry button:hover {
   .hero-photo .hero-tyre { display: none; }
 }
 
-/* ---------- v9: Apple-inspired energy ---------- */
-
-/* Hero headline: words rise in one by one after the preloader lifts */
 .hero-title .w {
   display: inline-block;
   opacity: 0;
@@ -1778,7 +1724,6 @@ form.enquiry button:hover {
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* Pinned comfort manifesto: extra-tall section, screen holds still, lines swap */
 .manifesto {
   position: relative;
   height: 300vh;
@@ -1855,7 +1800,6 @@ form.enquiry button:hover {
 }
 .manifesto-dots .dot.active { background: var(--gold); transform: scale(1.3); }
 
-/* The stand: dark product stage with the scroll-spinning tyre */
 .stand {
   background: linear-gradient(180deg, #05080f, #0a1526 55%, #05080f);
   padding: 130px 0;
@@ -1917,7 +1861,6 @@ form.enquiry button:hover {
   margin-top: 46px;
 }
 
-/* Find your drive picker */
 .drive-picker h2 { max-width: 760px; }
 .picker-btns {
   display: flex;
@@ -1959,7 +1902,6 @@ form.enquiry button:hover {
   max-width: 640px;
 }
 
-/* Brand marquee: logos drift slowly, pause on hover */
 .brand-marquee { overflow: hidden; }
 .brand-logos.marquee-track {
   display: flex;
@@ -1984,7 +1926,6 @@ form.enquiry button:hover {
   .stand-chips li:nth-child(4) { right: 0; }
 }
 
-/* v9 Story: dream band (honestly labelled AI impression) */
 .dream-band {
   position: relative;
   min-height: 560px;
@@ -2018,12 +1959,10 @@ form.enquiry button:hover {
   max-width: 560px;
 }
 
-/* v10: form feedback */
 .form-status { margin: 14px 0 0; font-size: 15px; min-height: 1.4em; }
 .form-status.error { color: #b23c3c; }
 .form-status.success { color: #1e6b3a; }
 
-/* v10: FAQ expand/collapse controls */
 .faq-controls { display: flex; gap: 12px; margin: 22px 0 6px; }
 .faq-controls button {
   font: inherit;
@@ -2039,14 +1978,12 @@ form.enquiry button:hover {
 }
 .faq-controls button:hover { background: var(--navy); color: #fff; }
 
-/* ---------- v11: power typography ---------- */
 h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
   font-stretch: 125%;
   letter-spacing: -0.015em;
   font-weight: 800;
 }
 
-/* ---------- v11: quick contact cluster (every page) ---------- */
 .quick-contact {
   position: fixed;
   right: 26px;
@@ -2075,7 +2012,6 @@ h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
 .qc-btn:hover { transform: translateY(-3px); box-shadow: 0 20px 38px rgba(6, 13, 23, 0.45); }
 .qc-whatsapp { background: var(--gold); color: var(--ink); }
 
-/* back-to-top moves to the left corner so the cluster owns the right */
 .to-top { right: auto; left: 26px; }
 
 @media (max-width: 640px) {
@@ -2085,19 +2021,15 @@ h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
   .to-top { left: 18px; }
 }
 
-/* v11: scroll button is always visible; arrow flips up/down */
 .to-top { opacity: 1; transform: none; pointer-events: auto; }
 .to-top svg { transition: transform 0.35s ease; }
 .to-top.down svg { transform: rotate(180deg); }
 
-/* ---------- v13: fixes from Lighthouse and axe ---------- */
-/* Gold labels on white were too faint (contrast 2.5). Darker gold on light, original gold on dark. */
 .kicker { color: #7a5c1e; }
 .section-dark .kicker, .reviews-section .kicker, .page-hero .kicker, .manifesto-stage .kicker,
 .stand .kicker, .dream-overlay .kicker, .editorial-overlay .kicker, .quote-band .kicker,
 .site-footer .kicker, .hero .kicker { color: var(--gold); }
 
-/* Footer column titles are no longer headings (fixes heading order) */
 .site-footer .footer-title {
   color: var(--white);
   font-family: "Archivo", "Inter", Arial, sans-serif;
@@ -2106,7 +2038,6 @@ h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
   font-size: 18px;
 }
 
-/* Text hidden visually but still read by screen readers */
 .sr-only {
   position: absolute; width: 1px; height: 1px; overflow: hidden;
   clip: rect(0 0 0 0); white-space: nowrap;
@@ -2116,10 +2047,6 @@ h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
 }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 
-/* ---------- v14: spacing system ----------
-   One scale for the whole site: 8, 16, 24, 32, 48, 64, 96, 120 px.
-   Sections breathe 120px (desktop) / 72px (mobile); text blocks sit 24px apart;
-   headings sit 16px above their rule; cards and columns use 32 to 64px gaps. */
 .wrap { padding: 0 32px; }
 .section { padding: 120px 0; }
 .trust-band { padding: 96px 0; }
@@ -2171,7 +2098,6 @@ h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
   .big-img { height: 280px; }
 }
 
-/* v14 touch-ups */
 .section-has-badge + .drive-picker { padding-top: 24px; }
 .values-line { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
 @media (max-width: 640px) {
@@ -2181,9 +2107,6 @@ h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
   .stand-chips li { position: static; animation: none; }
 }
 
-/* ---------- v15: the digital flagship ----------
-   Editorial chapters, hairline precision details, ceremonial pacing.
-   Standards of presentation only: no one else's identity is borrowed. */
 .ribbon {
   display: flex; justify-content: center; gap: 0; flex-wrap: wrap;
   background: #05080f; color: rgba(232,236,243,0.72);
@@ -2194,7 +2117,6 @@ h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
 .ribbon span + span::before { content: ""; position: absolute; left: 0; top: 50%; width: 3px; height: 3px; background: var(--gold); transform: translateY(-50%) rotate(45deg); }
 @media (max-width: 760px) { .ribbon span:nth-child(n+3) { display: none; } .ribbon { letter-spacing: 2px; } }
 
-/* chapter labels: roman numeral in a hairline ring */
 .chapter {
   display: flex; align-items: center; gap: 14px; margin-bottom: 18px;
   font-size: 12px; letter-spacing: 5px; text-transform: uppercase; font-weight: 700; color: #5b6b80;
@@ -2210,7 +2132,6 @@ h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
 .manifesto-stage .chapter::after { display: none; }
 .editorial-overlay .chapter { margin-bottom: 14px; }
 
-/* floating chapter rail */
 .chapter-rail {
   position: fixed; left: 24px; top: 50%; z-index: 40; transform: translate(-12px, -50%);
   display: flex; flex-direction: column; gap: 14px; opacity: 0; pointer-events: none;
@@ -2232,7 +2153,6 @@ h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
 .chapter-rail a:hover { color: #7a5c1e; }
 @media (max-width: 1350px) { .chapter-rail { display: none; } }
 
-/* legacy ledger */
 .legacy { background: #ffffff; padding: 120px 0; border-top: 1px solid var(--line); overflow: hidden; }
 .legacy-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: center; }
 .legacy-year {
@@ -2247,7 +2167,6 @@ h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
 .legacy-row p { margin: 0 !important; font-size: 18px; color: #3d4e63; }
 @media (max-width: 900px) { .legacy { padding: 80px 0; } .legacy-grid { grid-template-columns: 1fr; gap: 32px; } .legacy-row { grid-template-columns: 84px 1fr; gap: 16px; } .legacy-row b { font-size: 24px; } }
 
-/* precision: six steps along a hairline ruler */
 .precision { background: linear-gradient(180deg, #05080f, #0b1726); padding: 120px 0; color: #e8ecf3; }
 .precision h2 { color: #fff; font-size: clamp(32px, 4.6vw, 58px); max-width: 860px; margin-bottom: 40px; }
 .ruler {
@@ -2267,7 +2186,6 @@ h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
 @media (max-width: 900px) { .precision { padding: 80px 0; } .steps { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .steps { grid-template-columns: 1fr; } .steps li { padding: 24px 0; } }
 
-/* pull quote: ceremonial pause before the closing */
 .pull { background: #fff; padding: 140px 0 120px; text-align: center; }
 .pull-text { font-family: "Archivo", "Inter", Arial, sans-serif; font-stretch: 125%; font-weight: 800; font-size: clamp(34px, 6vw, 84px); line-height: 1.05; color: var(--navy); letter-spacing: -0.02em; margin: 0 auto 24px; max-width: 1000px; }
 .pull-text::before, .pull-text::after { content: ""; display: block; width: 72px; height: 2px; background: var(--gold); margin: 0 auto 32px; }
@@ -2275,13 +2193,10 @@ h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
 .pull-by { font-size: 12px; letter-spacing: 5px; text-transform: uppercase; color: #5b6b80; margin: 24px 0 0; }
 @media (max-width: 640px) { .pull { padding: 88px 0 72px; } }
 
-/* slower, ceremonial reveals */
 .reveal { transition-duration: 1.1s; transition-timing-function: cubic-bezier(.2,.7,.2,1); }
 
-/* colophon */
 .colophon { font-size: 12.5px; color: rgba(143,161,181,.85); max-width: 760px; line-height: 1.7; margin: 40px 0 0; padding-top: 24px; border-top: 1px solid rgba(143,161,181,.2); }
 
-/* v15: the Ronak Journey Line, a signature device on every page */
 .journey-line {
   position: fixed; left: 10px; top: 50%; width: 36px; height: 62vh; transform: translateY(-50%);
   z-index: 45; pointer-events: none; opacity: 0; transition: opacity .6s ease;
@@ -2297,29 +2212,25 @@ h1, h2, h3, .big-score, .hero-title, .manifesto-panel h2, .stand-head {
 @media (max-width: 900px) { .journey-line { width: 24px; left: 4px; opacity: .85; } .journey-line.show { opacity: .85; } }
 @media (max-width: 640px) { .journey-line { display: none; } }
 
-/* fine borders and controlled contrast */
 .pick-panel, .review-card, .brand-tile, .faq-list details, .enquiry { border-width: 1px; }
 .hairline { border-top: 1px solid rgba(192,160,98,.45); }
 
-/* subtle grain over everything (a tiny noise image, very low opacity) */
 body::after {
   content: ""; position: fixed; inset: 0; z-index: 90; pointer-events: none; opacity: .06;
   background-image: url("../images/grain.png"); background-size: 128px;
 }
 
-/* tactile photographic treatment: slightly matte, hairline gold frame inside the photo */
 .big-img, .drive-photo img, .wide-photo img {
   filter: contrast(1.05) saturate(.92);
   outline: 1px solid rgba(220,199,155,.55); outline-offset: -14px;
 }
 
-/* ---------- v15 scenes ---------- */
 .manifesto { height: 400vh; }
 @media (max-width: 900px) { .manifesto { height: 320vh; } }
 .manifesto-panel h2 { max-width: 900px; }
 .legacy-head { padding-bottom: 32px; }
 .legacy-head h2 { max-width: 760px; margin-top: 8px; }
-/* then / now reveal: the 1970 layer is clipped by the slider value */
+
 .then-now { padding-bottom: 72px; }
 .tn-frame { position: relative; aspect-ratio: 16 / 7; overflow: hidden; border: 1px solid rgba(192,160,98,.5); background: #0b1626; --tn: 55%; }
 .tn-layer { position: absolute; inset: 0; }
@@ -2336,7 +2247,7 @@ body::after {
 .legacy-year { font-size: clamp(120px, 20vw, 300px); }
 .legacy-cta { display: inline-block; margin-top: 24px; color: var(--navy); }
 .banner-sub { color: #e8edf3; font-size: 20px; margin: 0 0 24px; max-width: 520px; }
-/* people scene */
+
 .people { background: #fff; }
 .people h2 { max-width: 760px; margin: 8px 0 48px; }
 .people-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 72px; align-items: center; }
@@ -2349,43 +2260,42 @@ body::after {
 .people-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; outline: 1px solid rgba(220,199,155,.55); outline-offset: -14px; }
 .people-photo figcaption { font-size: 12px; color: #5b6b80; margin-top: 10px; }
 @media (max-width: 900px) { .people-grid { grid-template-columns: 1fr; gap: 32px; } }
-/* FAQ search */
+
 .faq-search { margin-bottom: 24px; }
 .faq-search label { display: block; font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: #5b6b80; margin-bottom: 8px; }
 .faq-search input { width: 100%; max-width: 520px; padding: 14px 16px; border: 1px solid rgba(11,22,38,.3); font: inherit; background: #fff; }
 .faq-search p { margin: 8px 0 0; font-size: 14px; color: #3d4c60; }
-/* closing pull quote sits on a dark night road */
+
 .pull { background: #05080f; }
 .pull-text { color: #fff; }
 .pull-by { color: #dcc79b; }
-/* quick contact: four buttons now, call shown first on phones */
+
 @media (max-width: 640px) { .qc-call { order: -1; } }
-/* motion: respect reduced-motion for the new pieces */
+
 @media (prefers-reduced-motion: reduce) {
   .journey-line path { transition: none; }
   * { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
-/* thin journey line along the bottom of the opening scene, drawn in on load */
+
 .hero-photo { position: relative; }
 .hero-photo::after { content: ""; position: absolute; left: 0; bottom: 36px; height: 1px; width: 100%; background: linear-gradient(90deg, transparent, #c0a062 30%, #dcc79b 70%, transparent); transform-origin: left; animation: heroLine 2.8s .6s ease-out both; }
 @keyframes heroLine { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 .tn-placeholder { align-items: flex-start; text-align: left; padding-left: 40px; }
 .banner-call { margin-left: 28px; }
 @media (max-width: 640px) { .banner-call { margin: 16px 0 0; display: block; } .tn-frame { aspect-ratio: 4 / 3; } .tn-placeholder { padding-left: 20px; } }
-/* fixed hero height so the serif font loading cannot shift the page */
+
 .hero-photo { height: 100vh; min-height: 640px; }
 .hero-photo .hero-title { min-height: 3.2em; }
 .ribbon { height: 34px; box-sizing: border-box; flex-wrap: nowrap; overflow: hidden; align-items: center; white-space: nowrap; line-height: 1; }
 @media (max-width: 640px) { .tn-placeholder span { font-size: 10px; letter-spacing: 1.5px; } .tn-cap { font-size: 9px; letter-spacing: 1px; } }
 
-/* ---------- v16: new Home hero images (both AI-generated, labelled in the footer) ---------- */
 .hero-photo .hero-shade {
   background:
     linear-gradient(100deg, rgba(5, 8, 15, 0.82) 0%, rgba(5, 8, 15, 0.45) 42%, rgba(5, 8, 15, 0.05) 100%),
     linear-gradient(0deg, rgba(5, 8, 15, 0.8) 0%, rgba(5, 8, 15, 0) 35%);
 }
 .hero-photo .hero-bg { object-position: 70% 55%; filter: saturate(1.05); }
-/* family option: the whole picture sits on the right, the left stays dark for the headline */
+
 .hero-family { background: #05080f; }
 .hero-family .hero-bg { height: auto; inset: 0 0 0 auto; margin: auto 0; width: 100%; object-fit: initial; transform: none; }
 .hero-family .hero-title { font-size: clamp(44px, 5vw, 76px); }
@@ -2398,23 +2308,18 @@ body::after {
   .hero-family .hero-kicker { letter-spacing: 3px; }
 }
 
-/* ---------- v16: responsive pass ----------
-   Tablets (641 to 900px) were squeezing the four links into the bar, so the hamburger menu now starts at 900px. */
 @media (max-width: 900px) {
   .nav-toggle-label { display: block; }
   .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--navy); flex-direction: column; align-items: flex-start; padding: 20px 28px 28px; gap: 18px; }
   .nav-toggle:checked ~ .nav-links { display: flex; }
 }
-/* fluid body text: grows a little with the screen instead of jumping at breakpoints */
+
 body { font-size: clamp(16px, 0.9rem + 0.25vw, 19px); }
-/* images and media never wider than their box */
+
 img, video, svg { max-width: 100%; }
-/* very large screens: stop the layout stretching */
+
 @media (min-width: 1700px) { .wrap { max-width: 1280px; } }
 
-/* ---------- v16: spacing and image polish ----------
-   One rule for every photo that sits beside text: same shape (4:3), same corners, same shadow,
-   same thin gold frame, so the pictures look like they belong to one family. */
 .split img, .people-photo img, .big-img {
   width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;
   border-radius: 16px;
@@ -2423,12 +2328,11 @@ img, video, svg { max-width: 100%; }
 }
 .people-photo img { aspect-ratio: 4 / 5; }
 .split { gap: clamp(32px, 6vw, 80px); }
-/* the text column is centred against the photo and kept to a readable line length */
+
 .split > div { max-width: 540px; }
 .split > div > p:last-child, .split > div > .btn { margin-bottom: 0; }
 .split .btn { margin-top: 12px; }
 
-/* FAQ: search, buttons and questions share one column width */
 .faq-search, .faq-controls { max-width: 820px; }
 .faq-search input { max-width: none; }
 .faq-list details { padding: 22px 28px; border-radius: 12px; }
@@ -2443,31 +2347,23 @@ img, video, svg { max-width: 100%; }
   .faq-controls button { flex: 1 1 calc(50% - 10px); }
   .faq-search input { font-size: 16px; }
 }
-/* two-column sections: photo first on phones, with a clear gap */
+
 @media (max-width: 900px) {
   .split > div { max-width: none; }
   .split { gap: 32px; }
   .split img, .big-img { aspect-ratio: 3 / 2; }
 }
 
-/* ================= v17 =================
-   Less text, one constant element, one tools button, flip cards, drawings. */
-
-/* the old ribbon, chapter labels, chapter rail and journey line are gone from the HTML;
-   these rules keep any leftovers hidden */
 .ribbon, .chapter, .chapter-rail, .journey-line, .quick-contact { display: none !important; }
 
-/* hero: smaller type, one button */
 .hero-photo h1 { font-size: clamp(34px, 4.6vw, 64px); line-height: 1.08; }
 .hero-photo .hero-inner p:not(.hero-kicker) { font-size: clamp(15px, 1.3vw, 18px); }
 .hero-photo .hero-inner { max-width: 640px; }
 .hero-photo .btn-row { margin-top: 22px; }
 
-/* preloader lines */
 .preloader-line { font-family: "Archivo", "Inter", Arial, sans-serif; font-stretch: 125%; font-weight: 700; color: var(--white); font-size: clamp(24px, 4.5vw, 44px); text-align: center; margin-top: 150px; opacity: 0; animation: text-across 0.9s ease 1.2s forwards; }
 .preloader-line2 { color: var(--gold); text-align: center; letter-spacing: 4px; text-transform: uppercase; font-size: 13px; margin-top: 10px; opacity: 0; animation: text-across 0.9s ease 1.7s forwards; }
 
-/* tools button: round, rotates when opened */
 .tools-fab { position: fixed; right: 20px; bottom: 20px; z-index: 80; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
 .tools-main { width: 56px; height: 56px; border-radius: 50%; border: 1px solid var(--gold); background: var(--navy); color: var(--gold); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 14px 30px rgba(6,13,23,.4); transition: transform .5s ease, background .3s; }
 .tools-main svg { width: 26px; height: 26px; }
@@ -2480,7 +2376,6 @@ img, video, svg { max-width: 100%; }
 .tools-list a:hover svg { color: var(--ink); }
 .to-top { bottom: 90px; }
 
-/* flip cards */
 .flip { perspective: 1000px; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; color: inherit; aspect-ratio: 4 / 5; display: block; width: 100%; }
 .flip-in { position: relative; display: block; width: 100%; height: 100%; transition: transform .8s ease; transform-style: preserve-3d; }
 .flip.flipped .flip-in { transform: rotateY(180deg); }
@@ -2494,14 +2389,12 @@ img, video, svg { max-width: 100%; }
 .drive-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 @media (max-width: 760px) { .drive-grid { grid-template-columns: 1fr; max-width: 360px; margin: 0 auto; } }
 
-/* our soul */
 .soul-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; }
 .soul-art { position: relative; margin: 0; }
 .soul-art img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; display: block; }
 .soul-glow { position: absolute; right: -28px; bottom: -28px; width: 120px; opacity: .9; }
 @media (max-width: 800px) { .soul-grid { grid-template-columns: 1fr; gap: 28px; } .soul-glow { right: -8px; width: 80px; } }
 
-/* scene 03 drawing and two-point timeline */
 .legacy { background: linear-gradient(160deg, var(--navy-2), var(--ink)); color: var(--white); padding: 80px 0; }
 .legacy h2 { color: var(--white); }
 .legacy-draw { text-align: center; margin-top: 24px; }
@@ -2514,19 +2407,15 @@ img, video, svg { max-width: 100%; }
 .tp-line { flex: 0 0 120px; height: 1px; background: repeating-linear-gradient(90deg, var(--gold) 0 6px, transparent 6px 12px); }
 @media (max-width: 640px) { .two-point { flex-direction: column; } .tp-line { flex: none; width: 1px; height: 40px; background: repeating-linear-gradient(180deg, var(--gold) 0 6px, transparent 6px 12px); } }
 
-/* tread line (a drawn divider) */
 .tread-line { height: 14px; margin: 18px 0 28px; background: repeating-linear-gradient(115deg, var(--gold) 0 3px, transparent 3px 14px); opacity: .55; border-top: 1px solid rgba(192,160,98,.5); border-bottom: 1px solid rgba(192,160,98,.5); }
 .steps b { display: inline-flex; width: 42px; height: 42px; border: 1px solid var(--gold); border-radius: 50%; align-items: center; justify-content: center; font-size: 14px; }
 
-/* reviews: round avatars, centred arrows */
 .avatar { width: 52px; height: 52px; border-radius: 50%; background: var(--gold); color: var(--ink); display: flex; align-items: center; justify-content: center; font-family: "Archivo", "Inter", sans-serif; font-weight: 800; font-size: 18px; margin-bottom: 12px; }
 .reviews-nav { display: flex; justify-content: center; gap: 16px; margin-top: 20px; }
 
-/* modern tyres picture and people photo */
 .modern-tyres { margin: 20px auto 26px; max-width: 900px; }
 .modern-tyres img { width: 100%; height: auto; border-radius: 6px; display: block; }
 
-/* footer social row */
 .footer-social { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 26px 0 8px; }
 .footer-social a { display: inline-flex; align-items: center; gap: 8px; min-width: 44px; height: 44px; justify-content: center; border: 1px solid rgba(192,160,98,.6); border-radius: 999px; color: var(--white); text-decoration: none; padding: 0 12px; }
 .footer-social a:hover { background: var(--gold); color: var(--ink); }
@@ -2534,7 +2423,6 @@ img, video, svg { max-width: 100%; }
 .footer-call { padding: 0 18px !important; }
 .colophon { font-size: 12px; opacity: .7; }
 
-/* FAQ warm images */
 .warm-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .warm-pair img { width: 100%; height: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; }
 .warm-pair img:nth-child(2) { margin-top: 28px; }
@@ -2543,9 +2431,6 @@ img, video, svg { max-width: 100%; }
 
 img.avatar { object-fit: cover; display: block; }
 
-/* ===== v17 fix: one container for header, hero and sections =====
-   Same width and same side padding everywhere, so left and right edges line up.
-   Hero text stays on the container's left edge with a wide enough line length. */
 .wrap, .hero-inner, .nav-bar, .page-hero-photo .wrap, .page-hero .wrap {
   max-width: 1200px; margin-left: auto; margin-right: auto; padding-left: 40px; padding-right: 40px; box-sizing: border-box;
 }
@@ -2569,7 +2454,6 @@ img.avatar { object-fit: cover; display: block; }
 .page-hero-photo h1 { font-size: clamp(34px, 4.6vw, 62px); line-height: 1.08; max-width: 900px; }
 @media (max-width: 900px) { .hero-photo .hero-inner { padding-bottom: 150px; } .to-top { bottom: 26px; } }
 
-/* Instagram slider (FAQs page) */
 .insta-slider { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding-top: 32px; padding-bottom: 12px; scrollbar-width: none; }
 .insta-slider::-webkit-scrollbar { display: none; }
 .insta-card { position: relative; flex: 0 0 260px; aspect-ratio: 4 / 5; scroll-snap-align: start; border-radius: 16px; overflow: hidden; border: 1px solid rgba(201,162,92,0.35); background: linear-gradient(160deg, #13233f, #070d1a); color: #fff; text-decoration: none; display: block; }
@@ -2584,34 +2468,23 @@ img.avatar { object-fit: cover; display: block; }
 .insta-slider { scroll-padding-left: 40px; } @media (max-width: 900px) { .insta-slider { scroll-padding-left: 28px; } } @media (max-width: 640px) { .insta-slider { scroll-padding-left: 22px; } }
 .insta-tag { left: auto; right: 12px; bottom: auto; top: 12px; }
 
-/* ---------- v29: calm pass ----------
-   Manan asked for less attention-grabbing motion so the site feels steady and sure.
-   Everything below only turns down effects. The content and layout stay as they were. */
-
-/* shorter opening: the rolling tyre now lasts about 2 seconds, not 3 */
 .preloader { animation: preloader-away 0.6s ease 1.5s forwards; }
 .preloader-tyre { animation-duration: 1s; }
 .preloader-tyre svg { animation-duration: 1s; }
 .preloader-text, .preloader-logo { animation-duration: 0.6s; animation-delay: 0.8s; }
 .preloader-sub { animation-duration: 0.6s; animation-delay: 1s; }
 
-/* headline just appears, no word-by-word rise; no turning wheel drawing behind it */
 .hero-title .w { animation: none; opacity: 1; transform: none; }
 .hero-wheel { display: none; }
 
-/* things that floated, pulsed or drifted now stay still */
-/* (the chips beside the stand tyre keep their gentle float, by request) */
 .hero-badge, .music-toggle.playing { animation: none; }
 .brand-marquee .marquee-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; }
 .brand-marquee .brand-tile[aria-hidden="true"] { display: none; }
 .chapter-rail { display: none; }
 
-/* sections fade in gently, with a much smaller lift */
 .reveal, .reveal:nth-child(odd) { transform: translateY(12px); transition-duration: 0.6s; }
 .reveal.revealed, .reveal.revealed:nth-child(odd) { transform: none; }
 
-/* ---------- v31: new Home layout ----------
-   Home is now seven plain sections: hero, proof, why, start here, brands and services, trust, visit. */
 .hero-photo h1 { font-size: clamp(44px, 6.4vw, 92px); line-height: 1.02; }
 .hero-photo .hero-inner p:not(.hero-kicker) { max-width: 560px; }
 .hero-photo .btn-row { gap: 14px; flex-wrap: wrap; }
@@ -2657,8 +2530,6 @@ img.avatar { object-fit: cover; display: block; }
   .trust-photos img { height: 200px; }
 }
 
-/* ---------- v32 ----------
-   1) slim stats strap  2) storytelling section with a picture for every line */
 .stats-strap { background: #070d18; border-bottom: 1px solid rgba(192, 160, 98, 0.35); color: rgba(255, 255, 255, 0.78); font-size: 14px; letter-spacing: 0.3px; }
 .stats-strap .wrap { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 34px; padding-top: 13px; padding-bottom: 13px; }
 .stats-strap b { color: var(--gold-soft); font-size: 17px; font-weight: 600; margin-right: 4px; }
@@ -2681,8 +2552,6 @@ img.avatar { object-fit: cover; display: block; }
 .svc-wheel img { transition: none; }
 .hero-photo h1 { font-size: clamp(34px, 4.6vw, 64px); line-height: 1.08; }
 
-/* ---------- v33 ---------- */
-/* stats band: compact, five facts we can back up */
 .stats-strap { display: none; }
 .stats-band { background: linear-gradient(135deg, #0b172b, #060b14); border-bottom: 1px solid rgba(192, 160, 98, 0.4); padding: 34px 0 26px; position: relative; }
 .stats-band::before { content: ""; position: absolute; inset: 0; background: radial-gradient(60% 120% at 50% 0%, rgba(192, 160, 98, 0.16), transparent 70%); pointer-events: none; }
@@ -2699,14 +2568,14 @@ img.avatar { object-fit: cover; display: block; }
   .stats-grid > div:nth-child(odd) { border-left: 0; }
   .stats-grid > div:nth-child(5) { grid-column: 1 / -1; border-left: 0; }
 }
-/* storytelling scenes: Ronak Enterprises is the hero of the section */
+
 .manifesto-logo { position: absolute; top: 11vh; left: 50%; transform: translateX(-50%); width: 190px; opacity: 0.95; }
 .manifesto-bigmark { width: min(560px, 80vw); display: block; margin: 0 auto; filter: drop-shadow(0 10px 40px rgba(0, 0, 0, 0.6)); }
 .manifesto-bigmark.small { width: min(300px, 60vw); margin-bottom: 26px; }
 .manifesto-panel[data-img="0"] ~ .x { display: none; }
 .brand-word { font-style: normal; color: var(--gold-soft); }
 .manifesto-shade { background: radial-gradient(70% 60% at 50% 55%, rgba(192, 160, 98, 0.16), transparent 70%), linear-gradient(180deg, rgba(5, 8, 15, 0.72), rgba(5, 8, 15, 0.5) 45%, rgba(5, 8, 15, 0.85)); }
-/* warmth: soft gold light on the dark sections, a gold edge on the picker answer */
+
 .hero-shade::after { content: ""; position: absolute; inset: 0; background: radial-gradient(55% 70% at 15% 80%, rgba(192, 160, 98, 0.18), transparent 70%); }
 .invite-section { background: radial-gradient(60% 80% at 50% 0%, rgba(192, 160, 98, 0.18), transparent 70%), linear-gradient(135deg, #0a1526, #05080f); }
 .pick-panel { border-left: 3px solid var(--gold); }
@@ -2714,7 +2583,7 @@ img.avatar { object-fit: cover; display: block; }
 .kicker { letter-spacing: 3px; }
 .hero-reach { margin-top: 22px; font-size: 14px; color: rgba(255, 255, 255, 0.82); }
 .hero-reach a { color: var(--gold-soft); text-decoration: none; border-bottom: 1px solid rgba(192, 160, 98, 0.5); }
-/* flip cards: no label. On a mouse the card turns on hover, on a phone it turns on tap. */
+
 .flip-front em { display: none; }
 @media (hover: hover) { .flip:hover .flip-in { transform: rotateY(180deg); } }
 .services-section .tread-line { margin: 18px 0 8px; }
