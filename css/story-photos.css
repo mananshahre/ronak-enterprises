@@ -54,5 +54,5 @@
 .dream-heart .gold-rule { margin: 8px 0 24px; }
 .dream-heart .dream-caption { font-size: 19px; max-width: 680px; }
 .dream-heart .heart-line { margin-top: 28px; color: #c0a062; font-size: 15px; letter-spacing: .22em; text-transform: uppercase; font-weight: 600; }
-.heart-wheel { position: absolute; right: -120px; top: 50%; width: 620px; height: 620px; margin-top: -310px; opacity: .22; pointer-events: none; }
-@media (max-width: 800px) { .dream-heart .dream-overlay { padding: 70px 0 64px; } .heart-wheel { width: 380px; height: 380px; right: -150px; margin-top: -190px; } .dream-heart .heart-line { letter-spacing: .12em; font-size: 13px; } }
+.heart-wheel { position: absolute; right: -120px; top: 50%; width: 620px; height: 620px; margin-top: -310px; opacity: .3; pointer-events: none; }
+@media (max-width: 800px) { .dream-heart .dream-overlay { padding: 70px 0 64px; } .heart-wheel { width: 380px; height: 380px; right: -150px; margin-top: -190px; opacity: .18; } .dream-heart .heart-line { letter-spacing: .12em; font-size: 13px; } }
